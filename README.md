@@ -82,8 +82,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="./profile/stats.svg" height="165" />
-  <img src="./profile/top-langs.svg" height="165" />
+  <img src="https://raw.githubusercontent.com/shong9124/shong9124/main/profile/stats.svg?v=2" height="165" />
+  <img src="https://raw.githubusercontent.com/shong9124/shong9124/main/profile/top-langs.svg?v=2" height="165" />
 </div>
 
 <br>
